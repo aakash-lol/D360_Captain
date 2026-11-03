@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <rect width="500" height="500" rx="100" fill="#000000"/>
+  <text x="70" y="270" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="900" font-size="190" fill="#0052FF">D</text>
+  <text x="195" y="270" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="900" font-size="190" fill="#FFFFFF">360</text>
+  <line x1="60" y1="325" x2="135" y2="325" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+  <text x="150" y="338" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="800" font-size="38" letter-spacing="9" fill="#FFFFFF">MAN</text>
+  <text x="278" y="338" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="800" font-size="38" letter-spacing="9" fill="#0052FF">POWER</text>
+  <line x1="435" y1="325" x2="445" y2="325" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+</svg>

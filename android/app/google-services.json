@@ -1,0 +1,254 @@
+{
+  "project_info": {
+    "project_number": "1018812968458",
+    "project_id": "d360-8cc70",
+    "storage_bucket": "d360-8cc70.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018812968458:android:155b326cb1ae7d3f5cb9f3",
+        "android_client_info": {
+          "package_name": "com.bouncers.d360"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1018812968458-8lmj8r0uh4e4a8q9p4fnjag59b7d029m.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bouncers.d360",
+            "certificate_hash": "5e7303c4f3cd2f80742963eeb48c0176e37674fc"
+          }
+        },
+        {
+          "client_id": "1018812968458-4he5orc5thmgkr5srn9gh6nrkh6mn597.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNI3b31NrkZoiDVSI8jS_6p9rKJpzByyQ"
+        },
+        {
+          "current_key": "AIzaSyCk_ecsD5hennEP4Parm6HHr1ttvKuotCw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1018812968458-4he5orc5thmgkr5srn9gh6nrkh6mn597.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1018812968458-75002d1bi554h894pv0tl8nua032662s.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.captain.d360"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018812968458:android:37b42e860b0d44575cb9f3",
+        "android_client_info": {
+          "package_name": "com.captain.d360"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1018812968458-1n9og5m7p218ig0l7i1r4jb5ccpmfpo3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.captain.d360",
+            "certificate_hash": "74a33c21125909a0abaed4786c1445db9df8260b"
+          }
+        },
+        {
+          "client_id": "1018812968458-d0lhv4iuvvb0vhcq3semevh86smrb87f.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.captain.d360",
+            "certificate_hash": "d93b3d5a0c6ec0f48178e3cda3015b8160bc7187"
+          }
+        },
+        {
+          "client_id": "1018812968458-esrgh505nfkvm23tdlchuf432sceat8t.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.captain.d360",
+            "certificate_hash": "e4d2d1f0b515ec64f0fa388f2750a542b48d1f19"
+          }
+        },
+        {
+          "client_id": "1018812968458-gfpatdfqftitl52949q2p1smoa66b6v1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.captain.d360",
+            "certificate_hash": "801eeb8b47de29544725042a8dd6d105d5374bc1"
+          }
+        },
+        {
+          "client_id": "1018812968458-pm29emafu6ohhgdpd6r0cnkqvdanv2s4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.captain.d360",
+            "certificate_hash": "5e7303c4f3cd2f80742963eeb48c0176e37674fc"
+          }
+        },
+        {
+          "client_id": "1018812968458-saaftq9e54imrnrfj2b8vrhha2aa4s7a.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.captain.d360",
+            "certificate_hash": "400192897f0a7dd78288f0eb497ac92f9797fd25"
+          }
+        },
+        {
+          "client_id": "1018812968458-4he5orc5thmgkr5srn9gh6nrkh6mn597.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNI3b31NrkZoiDVSI8jS_6p9rKJpzByyQ"
+        },
+        {
+          "current_key": "AIzaSyCk_ecsD5hennEP4Parm6HHr1ttvKuotCw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1018812968458-4he5orc5thmgkr5srn9gh6nrkh6mn597.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1018812968458-75002d1bi554h894pv0tl8nua032662s.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.captain.d360"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018812968458:android:597d71b7fe4665985cb9f3",
+        "android_client_info": {
+          "package_name": "com.customer.d360"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1018812968458-1s4d16492kg04p2k484qeah08cqct2nf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.customer.d360",
+            "certificate_hash": "5e7303c4f3cd2f80742963eeb48c0176e37674fc"
+          }
+        },
+        {
+          "client_id": "1018812968458-dnjivpcb9beclnchsub2m3rue98jamhi.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.customer.d360",
+            "certificate_hash": "400192897f0a7dd78288f0eb497ac92f9797fd25"
+          }
+        },
+        {
+          "client_id": "1018812968458-i3r8lob2bpabb8iig6g5upv8nbpln4av.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.customer.d360",
+            "certificate_hash": "d93b3d5a0c6ec0f48178e3cda3015b8160bc7187"
+          }
+        },
+        {
+          "client_id": "1018812968458-tkh88vj9ntq3ssem8fc5kvjomjhu3p0k.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.customer.d360",
+            "certificate_hash": "bbf820c7bf77392d8d5d433d4fe414fa392a95e6"
+          }
+        },
+        {
+          "client_id": "1018812968458-4he5orc5thmgkr5srn9gh6nrkh6mn597.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNI3b31NrkZoiDVSI8jS_6p9rKJpzByyQ"
+        },
+        {
+          "current_key": "AIzaSyCk_ecsD5hennEP4Parm6HHr1ttvKuotCw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1018812968458-4he5orc5thmgkr5srn9gh6nrkh6mn597.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1018812968458-75002d1bi554h894pv0tl8nua032662s.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.captain.d360"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018812968458:android:7ab9ea0b4b12c8d15cb9f3",
+        "android_client_info": {
+          "package_name": "com.d360.manpower"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1018812968458-4he5orc5thmgkr5srn9gh6nrkh6mn597.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNI3b31NrkZoiDVSI8jS_6p9rKJpzByyQ"
+        },
+        {
+          "current_key": "AIzaSyCk_ecsD5hennEP4Parm6HHr1ttvKuotCw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1018812968458-4he5orc5thmgkr5srn9gh6nrkh6mn597.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1018812968458-75002d1bi554h894pv0tl8nua032662s.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.captain.d360"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
