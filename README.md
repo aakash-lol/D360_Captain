@@ -635,4 +635,4 @@ flutter build apk --release
 
 ---
 
-*Developed by Abhishek — LYFAUX · D360 Bouncers Platform · 2025*
+*Developed by Aakash · D360 Captain Platform · 2026*
